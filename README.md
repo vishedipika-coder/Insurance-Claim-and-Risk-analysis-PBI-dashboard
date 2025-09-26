@@ -48,11 +48,7 @@ ________________________________________
 
 **📊 Visuals Used**
 
-
-
-
-
-
+https://github.com/vishedipika-coder/Insurance-Claim-and-Risk-analysis-PBI-dashboard/blob/main/visual%20used%20table.png
 ________________________________________
 **🚀 Business Impact**
 
